@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**Riya-codes11/Riya-codes11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Riya Yadav 👋
 
-Here are some ideas to get you started:
+### Electronics & Communication Engineering Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a B.Tech ECE student at Asansol Engineering College (2027 batch), interested in programming, software development, electronics and IoT.
+
+### 🎓 About Me
+- 🎓 B.Tech in Electronics & Communication Engineering
+- 💻 Interested in Java and Python
+- 🌱 Learning Data Structures and Algorithms
+- 🔭 Working on IoT and software development projects
+
+### 🛠️ Technical Skills
+- Languages: Java, Python, C
+- Database: Oracle SQL
+- Web: HTML, CSS, JSP, Servlets
+- Electronics: ESP32, Sensors, IoT
+
+### 🚀 Projects
+- Smart Safety Helmet for Miners
+- Online College Management and Recruitment System
+
+### 🔗 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/riya-yadav-a52497380
+
+---
+⭐ Thanks for visiting my profile!
+
+
